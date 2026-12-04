@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px; font-family: Arial, sans-serif; background: #f4f6fb; color: #202536; }
+main { max-width: 980px; margin: auto; background: white; padding: 26px; border-radius: 12px; box-shadow: 0 4px 18px #18233a12; }
+h1 { margin-top: 0; color: #263b70; }
+section, .panel { margin: 18px 0; padding: 16px; border: 1px solid #dce2ef; border-radius: 9px; }
+button { margin: 5px 5px 5px 0; padding: 9px 14px; border: 0; border-radius: 6px; background: #3159a6; color: white; cursor: pointer; }
+button:hover { background: #203f7d; }
+input, select { padding: 9px; margin: 5px 0; border: 1px solid #aeb9cc; border-radius: 5px; }
+ul { padding-left: 22px; }
+li, .item, .product, .course, .post, .banner, .employee { margin: 8px 0; padding: 12px; border: 1px solid #e0e5ee; border-radius: 7px; background: #fafbfe; }
+.answer { display: none; padding: 10px; background: #f1f5ff; }
+.highlight, .selected, .active { background: #fff0a8 !important; border-color: #d7a800 !important; }
+.details, .contact { display: none; color: #52617a; margin-top: 6px; }
+.discount { border: 2px solid #e58b32; }
+.out { color: #b42318; font-weight: bold; }
+.hidden { display: none; }
+.success { color: #147a3d; font-weight: bold; margin-top: 12px; }
+.invalid { border: 2px solid #d92d20 !important; background: #fff3f2; }
+.valid { border: 2px solid #159447 !important; }
+.tag { display: inline-block; margin: 4px; padding: 4px 8px; border-radius: 12px; background: #e5edff; }
