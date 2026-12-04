@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav"
+    },
+    {
+      "id": 2,
+      "name": "Diya"
+    },
+    {
+      "id": 3,
+      "name": "Kabir"
+    },
+    {
+      "id": 4,
+      "name": "Meera"
+    },
+    {
+      "id": 5,
+      "name": "Rohan"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "item": "Book"
+    },
+    {
+      "id": 2,
+      "item": "Pen"
+    },
+    {
+      "id": 3,
+      "item": "Bag"
+    },
+    {
+      "id": 4,
+      "item": "Bottle"
+    },
+    {
+      "id": 5,
+      "item": "Notebook"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Headphones"
+    },
+    {
+      "id": 2,
+      "name": "Watch"
+    },
+    {
+      "id": 3,
+      "name": "Backpack"
+    },
+    {
+      "id": 4,
+      "name": "Speaker"
+    },
+    {
+      "id": 5,
+      "name": "Keyboard"
+    }
+  ]
+}

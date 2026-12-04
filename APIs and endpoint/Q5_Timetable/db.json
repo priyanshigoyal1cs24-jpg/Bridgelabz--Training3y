@@ -1,0 +1,39 @@
+{
+  "timetable": [
+    {
+      "id": 1,
+      "day": "Monday",
+      "subject": "Computer Networks",
+      "faculty": "Dr. Sharma",
+      "time": "09:00 - 10:00"
+    },
+    {
+      "id": 2,
+      "day": "Monday",
+      "subject": "Database Management",
+      "faculty": "Prof. Verma",
+      "time": "10:00 - 11:00"
+    },
+    {
+      "id": 3,
+      "day": "Tuesday",
+      "subject": "Data Structures",
+      "faculty": "Dr. Singh",
+      "time": "09:00 - 10:00"
+    },
+    {
+      "id": 4,
+      "day": "Wednesday",
+      "subject": "Cloud Computing",
+      "faculty": "Prof. Gupta",
+      "time": "11:00 - 12:00"
+    },
+    {
+      "id": 5,
+      "day": "Friday",
+      "subject": "Java Programming",
+      "faculty": "Dr. Patel",
+      "time": "12:00 - 13:00"
+    }
+  ]
+}
